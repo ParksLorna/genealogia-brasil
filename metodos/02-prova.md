@@ -316,6 +316,19 @@ Exemplo inventado: o casamento de Clara Sabiá sumiu. No batismo de uma vizinha,
 
 *Engana* porque pode haver duas moças de mesmo nome na freguesia, e o assento costuma dar só o pai: a mãe fica por provar. Testado em 01/01/2027, em um caso do século 18, com o assento lido na imagem.
 
+## A madrinha solteira tem o nome dela: pode ser a irmã
+
+Serve para não tomar uma irmã pela sua antepassada. Irmãs podiam ter nomes quase iguais, com a ordem trocada, como Ana Joaquina e Joaquina Ana.
+
+1. Achou "Fulana, filha solteira de Sicrano" como madrinha? Anote também o padrinho, se for solteiro.
+2. Os dois podiam ser noivos. Procure o casamento deles nos meses seguintes.
+3. Casaram? Então a madrinha é a mulher dele, e não a sua antepassada, se ela casou com outro.
+4. Para achar as irmãs, busque no índice pelos avós: nos batismos dos netos, o FamilySearch guarda os avós como "Outro".
+
+**Exemplo inventado:** Firmina Maria Jatobá, solteira, é madrinha em março, ao lado de Bento Imbuia, solteiro. Em abril, Bento casa com Maria Firmina Jatobá. A madrinha era ela, e não a Firmina que você procurava.
+
+**Quando engana:** nem todo par de padrinhos solteiros casou. Sem o casamento, a dúvida continua. Testado em 02/01/2027, em uma família: derrubou um parentesco que parecia provado. Dica de [ParksLorna](https://github.com/ParksLorna).
+
 ## O zero
 "Não achei" só vale com a lista do que foi procurado: palavras, grafias, anos e livros. Teste a busca com um registro que você sabe que existe, **no mesmo livro ou filme**, incluindo as letras trocáveis (`B`/`P`, `C`/`K`, `F`/`V`). Número de filme digitado errado também dá zero, e a tela é igual. Conte quantos registros de um sobrenome comum há naquele ano: sem cobertura, a ausência não diz nada. **Amostra não é varredura:** folhear páginas soltas (uma a cada cinco, por exemplo) e não achar nada não prova ausência; anote sempre como amostra no diário.
 
