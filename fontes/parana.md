@@ -124,6 +124,17 @@ Exemplo inventado: o casamento de Bento Jatobá e Rita Curió diz só "segundo g
 
 *Engana* porque só um processo foi lido, e era de Tibagi e Castro: o resto do volume pode ser de outros lugares. Filtro de ano na busca fez o site recusar o pedido, e a recusa parece zero. Testado em 01/01/2027: a petição foi lida na imagem; as outras folhas do processo, só na transcrição. Um sobrenome comum, preso ao grupo, trouxe 67 folhas.
 
+**Castro: os casamentos de 1798 a cerca de 1806 trazem os avós dos noivos.** Serve para subir duas gerações com um papel só, em família de Castro e dos Campos Gerais.
+
+1. Com a conta aberta no FamilySearch, que é grátis, abra o grupo de imagens [`005702633`](https://www.familysearch.org/pt/records/images/search-results?page=1&imageGroupNumbers=005702633). É o livro de casamentos de 1798 a 1817, com 102 imagens.
+2. Folheie pela data, com a transcrição ao lado da imagem, e procure o sobrenome. Nos assentos lidos até cerca de 1806, o padre escreveu os pais, os avós e a terra de cada um. Nos lidos de 1810 em diante, só os pais.
+3. O seu antepassado casou depois disso, ou em outra vila? Procure o casamento de um irmão ou irmã entre 1798 e 1806. Os avós são os mesmos, se os dois têm o mesmo pai e a mesma mãe.
+4. Achou? Confira os nomes na imagem.
+
+Exemplo inventado: Bento Jatobá casou em 1811, e o papel só diz os pais. A irmã Rita casou em 1803, e o assento dela traz os quatro avós, com a vila de cada um.
+
+*Engana* porque a transcrição pode trocar quem é padrinho e quem é avô, e o padre podia errar a terra de um avô que nunca viu. O ano em que os avós somem é aproximado: não li todos os assentos de 1806 a 1810. Testado em 02/01/2027: a transcrição de 99 das 102 imagens, e alguns casamentos conferidos na imagem. As imagens 1, 23 e 36 vieram sem texto. Dica de [ParksLorna](https://github.com/ParksLorna).
+
 **Piraí do Sul: livros de igreja que aparecem como "Piraí, Rio de Janeiro".** Serve para quem procura batismo ou casamento em Piraí do Sul e não acha os livros com o nome certo. Serve também para quem é do sul fluminense não tomar por seu um registro do Paraná.
 
 1. Na busca por texto do FamilySearch, procure o nome sem marcar o Paraná. O livro vem com o título "Piraí, Rio de Janeiro", entre 1860 e 1926.
