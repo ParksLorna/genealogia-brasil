@@ -193,6 +193,18 @@ Exemplo inventado: na casa de Bento Jatobá, a nota diz que falta a sogra, Rita,
 
 *Engana* porque a nota só dá o primeiro nome, e a idade é aproximada: no teste, errou uns quatro anos. Testado em 01/01/2027: uma casa de 1804 lida na imagem, que se ligou a dois casamentos. As listas dos outros anos não foram lidas na imagem.
 
+**Curitiba e Campos Gerais, 1772: lista de moradores aberta em Lisboa, com a futura Castro.** Serve para ver a casa inteira, com mulher, filhos, idades e bens, quando falta o batismo ou o casamento. Grátis e sem login.
+
+1. Abra o [códice 2105 do Arquivo Histórico Ultramarino](https://digitarq.arquivos.pt/documentDetails/34dd626fa4e4443ebd7014710de62429) e clique na imagem, em "Ver 741 ficheiros". São várias vilas juntas, sem índice de nomes.
+2. Em "Navegar", escreva o número da foto. Curitiba vai da 500 à 680.
+3. Procura a região de Castro? Comece na 634, onde abre a "Lista dos Campos Gerais", com bairros como Catanduva, Pitangui, Iapó e Morungaba.
+4. Veja também as fazendas, da 672 à 679: dizem o dono e, em várias, o fazendeiro.
+5. Leia a coluna da direita de cada casa. Ela diz se a pessoa cuidava da fazenda de outro.
+
+Exemplo inventado: Bento Jatobá aparece como fazendeiro na lista das fazendas. Na lista das casas, ele está com a mulher, Rita Curió, e o filho Gaspar, de 20 anos.
+
+*Engana* porque a idade erra por vários anos, filho casado está em outra casa e a lista não diz os pais do dono da casa. O "1" de um dos escrivães parece um "5": compare com 16 e 18 na mesma folha. Testado em 02/01/2027: fotos 629 a 679 lidas na imagem, e casas já conhecidas por outros papéis apareceram. As fotos 502 a 628 não foram lidas.
+
 ## Centro-Oeste (Campo Mourão, Pitanga e Guarapuava)
 
 Pesquisar no Centro-Oeste do Paraná exige atenção redobrada aos desmembramentos de município e comarca — um registro antigo de quem morou na região de Campo Mourão frequentemente está guardado em outra cidade.
