@@ -27,6 +27,7 @@ Guia montado e conferido nas páginas oficiais em **26/12/2026**, com **testes r
 | FamilySearch: [livros da igreja de Tibagi](https://www.familysearch.org/pt/search/) | Batismos de 1850 a 1886 (filme 103619806, 367 imagens), casamentos de 1850 a 1874 (filme 005701843, 107 imagens) e casamentos de 1886 a 1890. Em vários assentos, alguém anotou depois na margem onde está outro registro da mesma pessoa, às vezes com a data da morte ou outro nome | Conta grátis. Amplie a margem na imagem: a transcrição automática embaralha essas notas. "B. I" é o primeiro livro de batismos, "C. I" o primeiro de casamentos e "Ob." é óbito; depois vêm a folha ("v" é o verso) e o número. Vá ao outro livro pela data, porque folha e imagem não têm o mesmo número, e veja se a margem de lá aponta de volta. A nota é posterior e pode errar: quem prova é o assento | testado em 01/01/2027 (logado): uma nota de casamento levou ao batismo da noiva e ao casamento dos pais dela, lidos na imagem. A nota errava o dia do nascimento |
 | [Ofícios Diversos (1822–1921)](https://web.arquivoestado.sp.gov.br/web/digitalizado/textual/oficios_diversos) e [Maços de População (1765–1866)](https://web.arquivoestado.sp.gov.br/web/digitalizado/textual/macos_populacao), APESP ([Acervo Digitalizado](https://web.arquivoestado.sp.gov.br/web/acervo/digitalizados)) | Documentos paulistas que incluem o Paraná **antes de 1853**: *Ofícios Diversos* tem várias vilas do PR online; *Maços de População* online traz **somente `Paranaguá`** | Grátis, mas **a busca pede login gratuito**, que é a pessoa quem faz (visto em 29/12/2026). Sem CAPTCHA nos formulários de busca de `web.arquivoestado.sp.gov.br` (o CAPTCHA da página é só na newsletter do rodapé). Mais detalhes e outras vilas pré-1853 na seção *Antes de 1853 (São Paulo)* | passou (26/12/2026): cobertura online de localidades do PR conferida nos formulários |
 | *Genealogia Paranaense*, Francisco Negrão (6 vols., 1926–1950) | Famílias antigas do Paraná (domínio público; ex. [Vol. 1](https://archive.org/details/genealogia-paranaense-vol.-1-francisco-negrao) e [Vol. 3](https://archive.org/details/genealogia-paranaense-vol.-3-francisco-negrao_202108/Genealogia%20Paranaense%20-%20Vol.%203%20-%20Francisco%20Negr%C3%A3o) no Internet Archive) | Grátis, leitura/PDF direto. Obra secundária clássica — usar como pista e sempre conferir no documento original | não se aplica |
+| [*Genealogia Tropeira*](https://archive.org/search?query=genealogia+tropeira), coletânea em seis volumes, no Internet Archive ([volume 1](https://archive.org/details/GenealogiaTropeiraVolume12008)) | Famílias de Curitiba, Campos Gerais, Castro, Lapa e do caminho até o Rio Grande do Sul, séculos 17 a 19. Cita batismos, inventários e listas | Grátis, sem login. Abra "Full text" e procure o sobrenome: [como buscar](#genealogias-impressas-busque-também-a-mulher-e-o-genro) | testado em 02/01/2027 no volume 1. *Engana:* são vários autores, que às vezes se contradizem. É pista forte, não prova. Dica de [ParksLorna](https://github.com/ParksLorna). |
 
 **Obituários recentes de Curitiba e RMC (Serviço Funerário Municipal):** o portal `curitiba.pr.gov.br` bloqueia robôs (`HTTP 403`) e exibe apenas as últimas 48h online, mas as listas diárias oficiais (com nº da FAF, idade, profissão, filiação, cônjuge, velório e sepultamento — inclusive moradores do interior falecidos em hospitais de Curitiba) permanecem indexadas abertamente na *Tribuna do Paraná* (`tribunapr.com.br/noticias/falecimentos/`) e na *Gazeta do Povo* (`gazetadopovo.com.br/curitiba/falecimentos/falecimentos-curitiba-D-M-AAAA/`, sem zero à esquerda no dia e no mês).
 
@@ -40,6 +41,21 @@ Guia montado e conferido nas páginas oficiais em **26/12/2026**, com **testes r
 Exemplo inventado: Bento Jatobá era colono. Procure a delegacia da época e peça a busca no livro de inscrição, mesmo sem saber o número da carteira.
 
 *Engana* porque a lei mandava ter o livro, mas ele pode não ter sobrado. Conferido em 29/12/2026: o fundo, a série e a nota abriram no SIAN. Nenhuma delegacia foi consultada. Dica de [rugged97](https://github.com/rugged97), no [PR 251](https://github.com/jotage0410/genealogia-brasil/pull/251).
+
+### Genealogias impressas: busque também a mulher e o genro
+
+Serve para achar o nome completo de quem aparece cada hora com um sobrenome, e os filhos citados em inventários que não estão na internet. Vale para a *Genealogia Paranaense*, a *Genealogia Tropeira* e a [*Genealogia Paulistana*](http://www.arvore.net.br/Paulistana/), todas grátis e com texto.
+
+1. Não busque só o homem. Busque a mãe dele, a mulher e os sogros: nome raro confunde menos.
+2. Procure em todos os volumes, e não só no título do sobrenome. O casal costuma estar no título da família dela.
+3. Na *Genealogia Paranaense*, que tem [o volume 3 com texto](https://archive.org/details/vol3_Genealogia_Paranaense), "C. O." é o Cartório de Órfãos, sinal de que o autor cita um inventário. "C. E." é o cartório da igreja.
+4. O texto automático troca "ç" por "g" ou "f". Tente "Franga" para França e "Gongalves" para Gonçalves.
+5. Antes de aceitar o zero, procure um nome que você sabe que está no livro.
+6. Achou os pais ou os avós? Procure o casamento de um filho ou neto na igreja, para provar.
+
+**Exemplo inventado:** Gaspar é "Jatobá" num papel e "Imbuia" em outro. No título da família da mulher, o livro escreve "Gaspar Imbuia Jatobá".
+
+**Quando engana:** livro é pista, não registro. O resumo de IA do Google às vezes diz em que livro a pessoa está, mas erra parentesco: num caso, chamou uma neta de filha. Testado em 02/01/2027 nas três obras: um nome duplo apareceu assim, e quatro avós dados pelo livro bateram com um casamento da igreja. Dica de [ParksLorna](https://github.com/ParksLorna).
 
 ### Naturalizações históricas no Paraná
 
