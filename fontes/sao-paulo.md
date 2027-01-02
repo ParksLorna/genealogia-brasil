@@ -745,6 +745,24 @@ Parte das dispensas da Arquidiocese de São Paulo, de 1667 a 1920, está no [cat
 
 Lemos o guia do blog em 29/12/2026. Não abrimos os processos. Dica de [rafaelss95](https://github.com/rafaelss95), no [PR 634](https://github.com/jotage0410/genealogia-brasil/pull/634).
 
+### Dispensas de casamento: do índice ao volume certo
+
+Serve para achar o processo sem folhear o filme inteiro. Completa o passo de cima, quando o índice do blog não leva ao processo.
+
+1. **Procure o noivo no índice.** Quatro dos índices têm texto automático. Com a conta aberta, na coleção [2177299](https://www.familysearch.org/search/collection/2177299), abra São Paulo, "Arquidiocese de São Paulo, Parte C" e o índice de dispensas de 1672 a 1919. Abra uma folha, clique em "Ver grupo de imagens" (633 imagens) e troque o fim do endereço por `view=fullText`. O índice nº 1 vai da imagem 189 à 295; o nº 2, da 296 à 401; o nº 3, da 402 à 505; o nº 4, da 506 à 633.
+2. Cada letra termina com "continua no Índice nº tal". O nº 5 é o item 1 do filme 4002856, imagens 1 a 116. Ele não tem texto automático: leia na imagem.
+3. **Anote a linha inteira:** ano, noivo, noiva, estante, gaveta e número do volume.
+4. **Ache o filme do volume.** No [catálogo 245954](https://www.familysearch.org/pt/search/catalog/245954), cada filme diz de que volume a que volume vai. Para abrir, use `https://www.familysearch.org/pt/search/catalog/film?dgs=00NNNNNNN&cat=245954&i=0`, com o número do filme no lugar de `NNNNNNN`.
+5. Os volumes estão em ordem dentro do filme. Divida as imagens pelo número de volumes e pule para perto.
+6. **Leia a capa.** Muitos volumes começam com uma folha datilografada, "Oradores", que lista os noivos dali.
+7. Leia o processo inteiro. Ele costuma copiar os batismos dos noivos, com os padrinhos.
+
+**Sem o índice?** Na mesma coleção, abra "Arquidiocese de São Paulo, Parte B". Os processos estão por ano e volume e, dentro do ano, pelo primeiro nome do noivo. Abra um volume do meio e veja se a letra vem antes ou depois.
+
+**Exemplo inventado:** Olavo Jatobá casou em 1820. Abra um volume do fim de 1820, veja a letra, ande até o O e leia a lista da capa.
+
+**Quando engana:** a transcrição separa a coluna dos noivos da coluna das noivas, então confira o par na imagem. Nome ausente não prova que não houve licença, que podia ser dada na vila. Um filme cobre só algumas letras: zero nele não vale para o ano inteiro. Há folhas com cadeado, e em um filme de 1819 as 12 folhas testadas estavam assim. Testado em 01 e 02/01/2027: 445 folhas do índice lidas na transcrição, dois noivos já conhecidos estavam lá, e o índice levou a outros dois processos. Dica de [ParksLorna](https://github.com/ParksLorna).
+
 ### Santa Cruz das Palmeiras e Casa Branca: a quem pedir
 
 Em 28/12/2026, o catálogo do FamilySearch só tinha livros de cartório dessas duas cidades. Para batismo, casamento ou óbito de igreja, o caminho é pedir:
