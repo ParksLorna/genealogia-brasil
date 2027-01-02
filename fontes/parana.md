@@ -157,6 +157,19 @@ Exemplo inventado: o batismo de Lina Jatobá, de 1905, parece cair numa falha en
 
 *Engana* porque a letra do vigário de 1905 é difícil, e a transcrição erra muito: zero ali pede leitura na imagem. Testado em 01/01/2027: o livro "Batismos 1899-1904" de Tomazina tem 161 imagens, com março de 1905 na 130 e julho de 1906 na 159. O nome comum achou folhas em `004640527` e `004001345` e deu zero em `004583647`, que respondeu pelo índice de nomes.
 
+### Curitiba: casamentos de 1732 a 1835, com os avós depois de 1757
+
+Serve para subir mais uma geração em famílias de Curitiba e dos Campos Gerais. O livro tem também casamentos das capelas do Iapó (hoje Castro), Capão Alto e Pitangui.
+
+1. Com a conta aberta no FamilySearch, que é grátis, abra o grupo de imagens [`004644901`](https://www.familysearch.org/pt/records/images/search-results?page=1&imageGroupNumbers=004644901). São dois livros seguidos: de 1732 a 1758, com 199 imagens, e de 1758 em diante, com 188.
+2. Folheie pela data, com a transcrição ao lado da imagem.
+3. Até 1757 o assento só traz os pais. Uma ordem de visita de janeiro daquele ano manda escrever os avós. Nas folhas lidas de 1762 a 1776, quase todos trazem.
+4. O casal é mais antigo? Procure o casamento de um filho depois de 1757. Os avós do filho são os pais do casal.
+
+**Exemplo inventado:** Gaspar Jatobá casou em 1740, e o papel não diz os avós. Um filho casou em 1765, e ali estão os pais de Gaspar.
+
+**Quando engana:** a transcrição troca "setenta" por "sessenta", então confira o ano pela ordem das folhas. A busca por nome foi recusada pelo site e pareceu zero. Testado em 02/01/2027: parte dos dois livros lida na transcrição, e alguns casamentos conferidos na imagem. Dica de [ParksLorna](https://github.com/ParksLorna).
+
 ### Inventários de arquivos nos anais da ANPUH
 
 Os anais dos simpósios [V](https://www.snh2011.anpuh.org/resources/anais/anpuhnacional/ANPUH.S05.pdf) e [VI](https://www.snh2011.anpuh.org/resources/anais/anpuhnacional/ANPUH.S06.pdf) da ANPUH incluem inventários de arquivos municipais e eclesiásticos do Paraná. Abra os PDFs integrais. Busque o município, a paróquia ou a cúria. Confira as tabelas até o fim do artigo e anote o nome da série, o item, as datas e a página impressa.
